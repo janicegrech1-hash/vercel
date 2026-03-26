@@ -1,5 +1,11 @@
 # vercel
 
+## 50.37.2
+
+### Patch Changes
+
+- Fix `vercel flags` environment details output to show weighted split variants as normalized percentages in rule and default summaries. ([#15659](https://github.com/vercel/vercel/pull/15659))
+
 ## 50.37.1
 
 ### Patch Changes

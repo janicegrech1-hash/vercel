@@ -45,7 +45,7 @@
     "undici": "5.28.4"
   },
   "devDependencies": {
-    "@babel/core": "7.24.4",
+    "@babel/core": "7.29.6",
     "@babel/plugin-transform-modules-commonjs": "7.24.1",
     "@babel/preset-typescript": "7.26.0",
     "@tootallnate/once": "1.1.2",

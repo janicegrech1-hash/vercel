@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "identity-obj-proxy": "^3.0.0",
-    "jest": "^21.2.1",
+    "jest": "^30.4.2",
     "per-env": "^1.0.2",
     "preact-cli": "^2.1.0",
     "preact-cli-plugin-fast-async": "^1.0.1",
